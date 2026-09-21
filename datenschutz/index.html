@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8" />
+    <script>
+        (function () {
+            try {
+                var theme = localStorage.getItem("theme");
+                if (theme === "dark") document.documentElement.setAttribute("data-theme", "dark");
+                else if (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                    document.documentElement.setAttribute("data-theme", "dark");
+                }
+            } catch (error) { }
+        })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Datenschutz | Florian Cramer</title>
+    <meta name="description" content="Datenschutzerklärung und KI-Transparenz der Website von Florian Cramer." />
+    <meta name="robots" content="index, follow" />
+    <meta name="ai-usage" content="no-visitor-facing-ai-system" />
+    <link rel="canonical" href="https://floriancramer.github.io/datenschutz/" />
+    <link rel="icon" href="/assets/img/profile.png" type="image/png" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+
+<body>
+    <div id="app" data-page="datenschutz"></div>
+    <script src="/content/site.js"></script>
+    <script src="/assets/js/app.js"></script>
+</body>
+
+</html>
