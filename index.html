@@ -1,41 +1,342 @@
-<!DOCTYPE html>
-<html lang="de">
-
-<head>
-    <meta charset="UTF-8" />
-    <script>
-        (function () {
+<!doctype html>
+<html lang="de" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="light dark" />
+        <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+        <title>Florian Cramer | Ausbildung und eigene Softwareprojekte</title>
+        <meta
+            name="description"
+            content="Persönliches Portfolio von Florian Cramer (Leipzig): Ausbildung zum Fachinformatiker für Anwendungsentwicklung bei der Levelbuild AG, OpenWarnDE und MyOwnCar."
+        />
+        <link rel="canonical" href="https://floriancramer.github.io/" />
+        <meta property="og:site_name" content="Florian Cramer" />
+        <meta
+            property="og:title"
+            content="Florian Cramer | Ausbildung und eigene Softwareprojekte"
+        />
+        <meta
+            property="og:description"
+            content="Ein persönlicher Einblick in meine Ausbildung bei der Levelbuild AG sowie meine Projekte OpenWarnDE und MyOwnCar (moc)."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://floriancramer.github.io/" />
+        <meta
+            property="og:image"
+            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+        />
+        <meta property="og:locale" content="de_DE" />
+        <meta name="twitter:card" content="summary" />
+        <meta
+            name="twitter:title"
+            content="Florian Cramer | Ausbildung und eigene Softwareprojekte"
+        />
+        <meta
+            name="twitter:description"
+            content="Ausbildung zum Fachinformatiker für Anwendungsentwicklung sowie eigene Softwareprojekte: OpenWarnDE und MyOwnCar (moc)."
+        />
+        <meta
+            name="twitter:image"
+            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+        />
+        <link rel="icon" href="/assets/img/profile-96.png" type="image/png" />
+        <link
+            rel="preload"
+            href="/assets/fonts/inter-latin.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/assets/css/style.css" />
+        <script>
             try {
-                var theme = localStorage.getItem("theme");
-                if (theme === "dark") document.documentElement.setAttribute("data-theme", "dark");
-                else if (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-                    document.documentElement.setAttribute("data-theme", "dark");
+                const theme = localStorage.getItem('theme');
+                if (
+                    theme === 'dark' ||
+                    (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+                ) {
+                    document.documentElement.dataset.theme = 'dark';
                 }
-            } catch (error) { }
-        })();
-    </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Florian Cramer | Softwareentwicklung und OpenWarnDE</title>
-    <meta name="description"
-        content="Portfolio von Florian Cramer: Fachinformatiker für Anwendungsentwicklung, OpenWarnDE-Entwickler und Feuerwehrmitglied." />
-    <meta name="robots" content="index, follow" />
-    <meta name="ai-usage" content="no-visitor-facing-ai-system" />
-    <link rel="canonical" href="https://floriancramer.github.io/" />
-    <meta property="og:title" content="Florian Cramer | Softwareentwicklung und OpenWarnDE" />
-    <meta property="og:description"
-        content="Softwareentwicklung mit Fokus auf Daten, Karten und verlässliche Informationsflüsse." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://floriancramer.github.io/" />
-    <meta property="og:image" content="https://floriancramer.github.io/assets/img/profile.png" />
-    <meta property="og:locale" content="de_DE" />
-    <link rel="icon" href="/assets/img/profile.png" type="image/png" />
-    <link rel="stylesheet" href="/assets/css/style.css" />
-</head>
-
-<body>
-    <div id="app" data-page="home"></div>
-    <script src="/content/site.js"></script>
-    <script src="/assets/js/app.js"></script>
-</body>
-
+            } catch {}
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "WebSite",
+                        "@id": "https://floriancramer.github.io/#website",
+                        "url": "https://floriancramer.github.io/",
+                        "name": "Florian Cramer",
+                        "inLanguage": "de-DE",
+                        "description": "Persönliches Portfolio von Florian Cramer über Ausbildung und eigene Softwareprojekte."
+                    },
+                    {
+                        "@type": "Person",
+                        "@id": "https://floriancramer.github.io/#person",
+                        "name": "Florian Cramer",
+                        "givenName": "Florian",
+                        "familyName": "Cramer",
+                        "url": "https://floriancramer.github.io/",
+                        "image": "https://floriancramer.github.io/assets/img/profile-600.jpg",
+                        "email": "mailto:cramerflorian057@gmail.com",
+                        "jobTitle": "Auszubildender Fachinformatiker für Anwendungsentwicklung",
+                        "worksFor": {
+                            "@type": "Organization",
+                            "name": "Levelbuild AG",
+                            "address": {
+                                "@type": "PostalAddress",
+                                "addressLocality": "Leipzig",
+                                "addressCountry": "DE"
+                            }
+                        },
+                        "knowsAbout": [
+                            "SQL",
+                            "PostgreSQL",
+                            "Datenmodellierung",
+                            "React",
+                            "TypeScript",
+                            "Python",
+                            "Next.js",
+                            "Capacitor",
+                            "MapLibre GL JS"
+                        ],
+                        "sameAs": ["https://github.com/FlorianCramer"]
+                    }
+                ]
+            }
+        </script>
+        <script src="/assets/js/components.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+        <header class="fixed inset-x-0 top-0 z-40 px-4 pt-4">
+            <nav
+                class="site-header mx-auto flex max-w-4xl items-center justify-between rounded-2xl border border-slate-200/80 bg-white/85 p-2 shadow-lg backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/85"
+                aria-label="Hauptnavigation"
+            >
+                <a
+                    class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold tracking-tight text-slate-900 dark:text-white"
+                    href="/"
+                    ><img
+                        class="h-9 w-9 rounded-full object-cover ring-1 ring-slate-300 dark:ring-slate-700"
+                        src="/assets/img/profile-96.webp"
+                        alt=""
+                        width="36"
+                        height="36"
+                        decoding="async"
+                    />Florian Cramer</a
+                >
+                <div class="desktop-nav">
+                    <a class="tab-link" aria-current="page" href="/">Start</a
+                    ><a class="tab-link" href="/projekte/">Projekte</a
+                    ><a class="tab-link" href="/ueber-mich/">Über mich</a
+                    ><a class="tab-link" href="/impressum/">Rechtliches</a
+                    ><button
+                        class="tab-link"
+                        id="theme-toggle"
+                        type="button"
+                        aria-label="Darstellung wechseln"
+                        aria-pressed="false"
+                    >
+                        <span aria-hidden="true">◐</span>
+                    </button>
+                </div>
+                <button
+                    class="tab-link md:hidden"
+                    id="mobile-theme-toggle"
+                    type="button"
+                    aria-label="Darstellung wechseln"
+                    aria-pressed="false"
+                >
+                    <span aria-hidden="true">◐</span>
+                </button>
+            </nav>
+        </header>
+        <main id="inhalt" class="site-container pb-24 pt-36">
+            <section
+                class="grid items-end gap-10 pb-24 lg:grid-cols-[1.2fr_.8fr]"
+                aria-labelledby="hero-title"
+            >
+                <div>
+                    <p class="eyebrow">Florian Cramer · Anwendungsentwicklung · Leipzig</p>
+                    <h1
+                        id="hero-title"
+                        class="hero-title mt-5 max-w-3xl font-semibold tracking-tight text-slate-950 dark:text-white"
+                    >
+                        Hi, ich bin <span class="text-blue-700 dark:text-blue-400">Flo.</span>
+                    </h1>
+                    <p class="mt-6 max-w-2xl text-xl leading-8 text-slate-700 dark:text-slate-300">
+                        Bei der Levelbuild AG in Leipzig absolviere ich meine Ausbildung zum
+                        Fachinformatiker für Anwendungsentwicklung. In eigenen Projekten wie
+                        OpenWarnDE und MyOwnCar (moc) vertiefe ich meine Softwarekenntnisse.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <a class="button-primary" href="/projekte/">Projekte ansehen</a
+                        ><a class="button-secondary" href="/ueber-mich/">Über mich</a>
+                    </div>
+                </div>
+                <aside class="flex flex-col items-center lg:items-start" aria-label="Kurzprofil">
+                    <img
+                        class="h-48 w-48 rounded-full border-4 border-white object-cover shadow-xl ring-1 ring-slate-300 dark:border-slate-900 dark:ring-slate-700 sm:h-56 sm:w-56"
+                        src="/assets/img/profile-448.webp"
+                        alt="Portrait von Florian Cramer"
+                        width="224"
+                        height="224"
+                        fetchpriority="high"
+                        decoding="async"
+                    />
+                    <div class="surface mt-8 w-full border-l-2 border-l-blue-600 p-5">
+                        <p class="eyebrow">Aktuell</p>
+                        <p class="mt-3 text-lg font-medium text-slate-900 dark:text-white">
+                            Ausbildung und eigene Projekte
+                        </p>
+                        <dl class="mt-4 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                            <div class="grid gap-1 sm:grid-cols-[5.5rem_1fr] sm:gap-3">
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Ausbildung
+                                </dt>
+                                <dd>Fachinformatiker für Anwendungsentwicklung · 3. Lehrjahr</dd>
+                            </div>
+                            <div class="grid gap-1 sm:grid-cols-[5.5rem_1fr] sm:gap-3">
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Praxis
+                                </dt>
+                                <dd>SQL, Datenmodelle, Kundenanforderungen</dd>
+                            </div>
+                            <div class="grid gap-1 sm:grid-cols-[5.5rem_1fr] sm:gap-3">
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Freizeit
+                                </dt>
+                                <dd>
+                                    <span class="no-hyphens">OpenWarnDE</span> und
+                                    <span class="no-hyphens">MyOwnCar</span> (moc)
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                </aside>
+            </section>
+            <section
+                id="ueber-mich"
+                class="grid gap-8 border-t border-slate-200 py-20 lg:grid-cols-[.7fr_1.3fr] dark:border-slate-800"
+                aria-labelledby="about-title"
+            >
+                <div>
+                    <p class="eyebrow">Über mich</p>
+                    <h2
+                        id="about-title"
+                        class="section-title mt-3 font-semibold tracking-tight dark:text-white"
+                    >
+                        Berufspraxis und eigene Projekte.
+                    </h2>
+                </div>
+                <div class="prose-content">
+                    <p>
+                        Bei der Levelbuild AG arbeite ich mit SQL, bearbeite technische Tickets und
+                        setze Anforderungen auf der unternehmenseigenen Plattform um. Dazu gehören
+                        No-Code-Lösungen, Maskendesign und Datenmodellierung.
+                    </p>
+                    <p>
+                        Im Austausch mit Kunden nehme ich Anforderungen auf, kläre Ziele und stimme
+                        Lösungswege ab. Weil klassische, codebasierte Entwicklung in meinem
+                        Berufsalltag bisher nur einen Teil ausmacht, vertiefe ich sie gezielt in
+                        eigenen Projekten. Dabei beschäftige ich mich auch damit, KI sinnvoll
+                        einzusetzen und Ergebnisse selbst zu prüfen und zu testen.
+                    </p>
+                    <p>
+                        <a href="mailto:cramerflorian057@gmail.com">Kontakt aufnehmen →</a>
+                    </p>
+                </div>
+            </section>
+            <section
+                class="border-t border-slate-200 py-20 dark:border-slate-800"
+                aria-labelledby="projects-title"
+            >
+                <div class="flex items-end justify-between gap-4">
+                    <div>
+                        <p class="eyebrow">Ausgewählte Projekte</p>
+                        <h2
+                            id="projects-title"
+                            class="section-title mt-3 font-semibold tracking-tight dark:text-white"
+                        >
+                            Zwei Projekte, zwei Lernfelder.
+                        </h2>
+                    </div>
+                    <a
+                        class="hidden text-sm font-medium text-blue-700 underline underline-offset-4 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300 sm:block"
+                        href="/projekte/"
+                        >Alle Projekte →</a
+                    >
+                </div>
+                <div class="mt-8 grid gap-5 md:grid-cols-2">
+                    <article class="surface p-6 transition hover:-translate-y-1 hover:shadow-md">
+                        <p class="font-mono text-xs text-blue-700 dark:text-blue-400">
+                            01 · Berufsschulprojekt · Open Source
+                        </p>
+                        <h3 class="mt-3 text-2xl font-semibold dark:text-white">
+                            <span class="no-hyphens">OpenWarnDE</span>
+                        </h3>
+                        <p class="mt-3 text-slate-700 dark:text-slate-300">
+                            Mein bisher umfangreichstes Codeprojekt: öffentliche Daten verarbeiten,
+                            über eine API bereitstellen und regional auf einer Karte darstellen.
+                        </p>
+                        <a
+                            class="mt-6 inline-flex min-h-11 items-center text-sm font-medium text-blue-700 underline underline-offset-4 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
+                            href="/projekte/openwarnde/"
+                            >Fallstudie OpenWarnDE →</a
+                        >
+                    </article>
+                    <article class="surface p-6 transition hover:-translate-y-1 hover:shadow-md">
+                        <p class="font-mono text-xs text-slate-600 dark:text-slate-400">
+                            02 · Eigenständiges Freizeitprojekt
+                        </p>
+                        <h3 class="mt-3 text-2xl font-semibold dark:text-white">
+                            <span class="no-hyphens">MyOwnCar</span> (moc)
+                        </h3>
+                        <p class="mt-3 text-slate-700 dark:text-slate-300">
+                            Eine digitale Fahrzeugakte für Tankhistorie, Verbrauch, Ausgaben und
+                            langfristige Kostenübersicht - entwickelt mit KI als Werkzeug.
+                        </p>
+                        <a
+                            class="mt-6 inline-flex min-h-11 items-center text-sm font-medium text-blue-700 underline underline-offset-4 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
+                            href="/projekte/myowncar/"
+                            >Projekt MyOwnCar ansehen →</a
+                        >
+                    </article>
+                </div>
+            </section>
+        </main>
+        <nav class="mobile-tabbar" aria-label="Mobile Hauptnavigation">
+            <a class="tab-link" aria-current="page" href="/">Start</a
+            ><a class="tab-link" href="/projekte/">Projekte</a
+            ><a class="tab-link" href="/ueber-mich/">Über mich</a
+            ><a class="tab-link" href="/impressum/">Rechtliches</a>
+        </nav>
+        <footer class="border-t border-slate-200 py-8 dark:border-slate-800">
+            <div
+                class="site-container flex flex-col gap-3 text-sm text-slate-600 dark:text-slate-400 sm:flex-row sm:items-center sm:justify-between"
+            >
+                <span>© 2026 Florian Cramer</span>
+                <div class="flex flex-wrap gap-4">
+                    <a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/impressum/"
+                        >Impressum</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/datenschutz/"
+                        >Datenschutz</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="https://github.com/FlorianCramer"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                    >
+                </div>
+            </div>
+        </footer>
+    </body>
 </html>

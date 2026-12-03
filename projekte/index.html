@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="light dark" />
+        <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+        <title>Softwareprojekte: OpenWarnDE & MyOwnCar | Florian Cramer</title>
+        <meta
+            name="description"
+            content="Ausgewählte Softwareprojekte von Florian Cramer: OpenWarnDE für öffentliche Warn- und Geodaten sowie MyOwnCar (moc) als digitale Fahrzeugakte."
+        />
+        <link rel="canonical" href="https://floriancramer.github.io/projekte/" />
+        <meta property="og:site_name" content="Florian Cramer" />
+        <meta
+            property="og:title"
+            content="Softwareprojekte: OpenWarnDE & MyOwnCar | Florian Cramer"
+        />
+        <meta
+            property="og:description"
+            content="OpenWarnDE und MyOwnCar (moc): zwei Projekte für datengetriebene Webentwicklung, APIs und KI-gestützte Anwendungsentwicklung."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://floriancramer.github.io/projekte/" />
+        <meta
+            property="og:image"
+            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+        />
+        <meta property="og:locale" content="de_DE" />
+        <meta name="twitter:card" content="summary" />
+        <meta
+            name="twitter:title"
+            content="Softwareprojekte: OpenWarnDE & MyOwnCar | Florian Cramer"
+        />
+        <meta
+            name="twitter:description"
+            content="Datengetriebene Webentwicklung mit OpenWarnDE und digitale Fahrzeugverwaltung mit MyOwnCar (moc)."
+        />
+        <meta
+            name="twitter:image"
+            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+        />
+        <link rel="icon" href="/assets/img/profile-96.png" type="image/png" />
+        <link
+            rel="preload"
+            href="/assets/fonts/inter-latin.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/assets/css/style.css" />
+        <script>
+            try {
+                const theme = localStorage.getItem('theme');
+                if (
+                    theme === 'dark' ||
+                    (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+                ) {
+                    document.documentElement.dataset.theme = 'dark';
+                }
+            } catch {}
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "CollectionPage",
+                        "url": "https://floriancramer.github.io/projekte/",
+                        "name": "Softwareprojekte von Florian Cramer",
+                        "inLanguage": "de-DE",
+                        "dateModified": "2026-12-03",
+                        "mainEntity": {
+                            "@type": "ItemList",
+                            "itemListElement": [
+                                {
+                                    "@type": "ListItem",
+                                    "position": 1,
+                                    "name": "OpenWarnDE",
+                                    "url": "https://floriancramer.github.io/projekte/openwarnde/"
+                                },
+                                {
+                                    "@type": "ListItem",
+                                    "position": 2,
+                                    "name": "MyOwnCar (moc)",
+                                    "url": "https://floriancramer.github.io/projekte/myowncar/"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "Start",
+                                "item": "https://floriancramer.github.io/"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 2,
+                                "name": "Projekte",
+                                "item": "https://floriancramer.github.io/projekte/"
+                            }
+                        ]
+                    }
+                ]
+            }
+        </script>
+        <script src="/assets/js/components.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+        <header class="fixed inset-x-0 top-0 z-40 px-4 pt-4">
+            <nav
+                class="site-header mx-auto flex max-w-4xl items-center justify-between rounded-2xl border border-slate-200/80 bg-white/85 p-2 shadow-lg backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/85"
+                aria-label="Hauptnavigation"
+            >
+                <a
+                    class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold tracking-tight text-slate-900 dark:text-white"
+                    href="/"
+                    ><img
+                        class="h-9 w-9 rounded-full object-cover ring-1 ring-slate-300 dark:ring-slate-700"
+                        src="/assets/img/profile-96.webp"
+                        alt=""
+                        width="36"
+                        height="36"
+                        decoding="async"
+                    />Florian Cramer</a
+                >
+                <div class="desktop-nav">
+                    <a class="tab-link" href="/">Start</a
+                    ><a class="tab-link" aria-current="page" href="/projekte/">Projekte</a
+                    ><a class="tab-link" href="/ueber-mich/">Über mich</a
+                    ><a class="tab-link" href="/impressum/">Rechtliches</a
+                    ><button
+                        class="tab-link"
+                        id="theme-toggle"
+                        type="button"
+                        aria-label="Darstellung wechseln"
+                        aria-pressed="false"
+                    >
+                        <span aria-hidden="true">◐</span>
+                    </button>
+                </div>
+                <button
+                    class="tab-link md:hidden"
+                    id="mobile-theme-toggle"
+                    type="button"
+                    aria-label="Darstellung wechseln"
+                    aria-pressed="false"
+                >
+                    <span aria-hidden="true">◐</span>
+                </button>
+            </nav>
+        </header>
+        <main id="inhalt" class="site-container pb-24 pt-36">
+            <p class="eyebrow">Projekte</p>
+            <h1
+                class="page-title mt-4 max-w-3xl font-semibold tracking-tight text-slate-950 dark:text-white"
+            >
+                Projekte, in denen ich Softwareentwicklung vertiefe.
+            </h1>
+            <p class="mt-6 max-w-2xl text-xl leading-8 text-slate-700 dark:text-slate-300">
+                OpenWarnDE und MyOwnCar (moc) zeigen zwei unterschiedliche Schwerpunkte meiner
+                Projektarbeit außerhalb des Ausbildungsalltags: datengetriebene Webentwicklung mit
+                APIs und Geodaten sowie KI-gestützte Anwendungsentwicklung mit strukturierter
+                Qualitätsprüfung.
+            </p>
+            <div class="mt-14 grid gap-6 md:grid-cols-2">
+                <article class="surface flex flex-col justify-between p-7">
+                    <div>
+                        <p class="font-mono text-xs text-blue-700 dark:text-blue-400">
+                            Berufsschulprojekt · Open Source · in Entwicklung
+                        </p>
+                        <h2 class="mt-3 text-3xl font-semibold dark:text-white">
+                            <span class="no-hyphens">OpenWarnDE</span>
+                        </h2>
+                        <p class="mt-4 text-slate-700 dark:text-slate-300">
+                            Mein bisher umfangreichstes Codeprojekt: öffentliche Warn- und
+                            Gefährdungsdaten zusammenführen, über eine API bereitstellen und
+                            regional auf einer Karte darstellen.
+                        </p>
+                        <dl
+                            class="mt-6 space-y-2 border-t border-slate-200 pt-4 text-sm dark:border-slate-800"
+                        >
+                            <div class="grid gap-1 sm:grid-cols-[6rem_1fr] sm:gap-2">
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Technologien
+                                </dt>
+                                <dd class="text-slate-700 dark:text-slate-300">
+                                    React, TypeScript, Python, MapLibre, Firebase, Capacitor
+                                </dd>
+                            </div>
+                            <div class="grid gap-1 sm:grid-cols-[6rem_1fr] sm:gap-2">
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Lernfeld
+                                </dt>
+                                <dd class="text-slate-700 dark:text-slate-300">
+                                    Datenpipelines, API-Design und Geodatenvisualisierung
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="mt-7">
+                        <a class="button-primary" href="/projekte/openwarnde/"
+                            >Fallstudie OpenWarnDE lesen</a
+                        >
+                    </div>
+                </article>
+                <article class="surface flex flex-col justify-between p-7">
+                    <div>
+                        <p class="font-mono text-xs text-slate-600 dark:text-slate-400">
+                            Eigenständiges Freizeitprojekt
+                        </p>
+                        <h2 class="mt-3 text-3xl font-semibold dark:text-white">
+                            <span class="no-hyphens">MyOwnCar</span> (moc)
+                        </h2>
+                        <p class="mt-4 text-slate-700 dark:text-slate-300">
+                            Eine digitale Einzelfahrzeugakte für Tankhistorie, Verbrauch, Ausgaben
+                            und langfristige Kostenübersicht. Bei der Umsetzung nutze und prüfe ich
+                            KI-gestützte Ergebnisse.
+                        </p>
+                        <dl
+                            class="mt-6 space-y-2 border-t border-slate-200 pt-4 text-sm dark:border-slate-800"
+                        >
+                            <div class="grid gap-1 sm:grid-cols-[6rem_1fr] sm:gap-2">
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Technologien
+                                </dt>
+                                <dd class="text-slate-700 dark:text-slate-300">
+                                    Next.js, Capacitor
+                                </dd>
+                            </div>
+                            <div class="grid gap-1 sm:grid-cols-[6rem_1fr] sm:gap-2">
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Lernfeld
+                                </dt>
+                                <dd class="text-slate-700 dark:text-slate-300">
+                                    Konzeption, Aufgabensteuerung und Testen im KI-Workflow
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="mt-7">
+                        <a class="button-secondary" href="/projekte/myowncar/"
+                            >Projekt MyOwnCar ansehen</a
+                        >
+                    </div>
+                </article>
+            </div>
+        </main>
+        <nav class="mobile-tabbar" aria-label="Mobile Hauptnavigation">
+            <a class="tab-link" href="/">Start</a
+            ><a class="tab-link" aria-current="page" href="/projekte/">Projekte</a
+            ><a class="tab-link" href="/ueber-mich/">Über mich</a
+            ><a class="tab-link" href="/impressum/">Rechtliches</a>
+        </nav>
+        <footer class="border-t border-slate-200 py-8 dark:border-slate-800">
+            <div
+                class="site-container flex flex-col gap-3 text-sm text-slate-600 dark:text-slate-400 sm:flex-row sm:items-center sm:justify-between"
+            >
+                <span>© 2026 Florian Cramer</span>
+                <div class="flex flex-wrap gap-4">
+                    <a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/impressum/"
+                        >Impressum</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/datenschutz/"
+                        >Datenschutz</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="https://github.com/FlorianCramer"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                    >
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

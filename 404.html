@@ -1,30 +1,115 @@
-<!DOCTYPE html>
-<html lang="de">
-
-<head>
-    <meta charset="UTF-8" />
-    <script>
-        (function () {
+<!doctype html>
+<html lang="de" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="light dark" />
+        <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+        <title>Seite nicht gefunden | Florian Cramer</title>
+        <meta name="robots" content="noindex" />
+        <link rel="icon" href="/assets/img/profile-96.png" type="image/png" />
+        <link
+            rel="preload"
+            href="/assets/fonts/inter-latin.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/assets/css/style.css" />
+        <script>
             try {
-                var theme = localStorage.getItem("theme");
-                if (theme === "dark") document.documentElement.setAttribute("data-theme", "dark");
-                else if (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-                    document.documentElement.setAttribute("data-theme", "dark");
+                const theme = localStorage.getItem('theme');
+                if (
+                    theme === 'dark' ||
+                    (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+                ) {
+                    document.documentElement.dataset.theme = 'dark';
                 }
-            } catch (error) { }
-        })();
-    </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Seite nicht gefunden | Florian Cramer</title>
-    <meta name="robots" content="noindex" />
-    <link rel="icon" href="/assets/img/profile.png" type="image/png" />
-    <link rel="stylesheet" href="/assets/css/style.css" />
-</head>
-
-<body>
-    <div id="app" data-page="not-found"></div>
-    <script src="/content/site.js"></script>
-    <script src="/assets/js/app.js"></script>
-</body>
-
+            } catch {}
+        </script>
+        <script src="/assets/js/components.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+        <header class="fixed inset-x-0 top-0 z-40 px-4 pt-4">
+            <nav
+                class="site-header mx-auto flex max-w-4xl items-center justify-between rounded-2xl border border-slate-200/80 bg-white/85 p-2 shadow-lg backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/85"
+                aria-label="Hauptnavigation"
+            >
+                <a
+                    class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold tracking-tight text-slate-900 dark:text-white"
+                    href="/"
+                    ><img
+                        class="h-9 w-9 rounded-full object-cover ring-1 ring-slate-300 dark:ring-slate-700"
+                        src="/assets/img/profile-96.webp"
+                        alt=""
+                        width="36"
+                        height="36"
+                        decoding="async"
+                    />Florian Cramer</a
+                >
+                <div class="desktop-nav">
+                    <a class="tab-link" href="/">Start</a
+                    ><a class="tab-link" href="/projekte/">Projekte</a
+                    ><a class="tab-link" href="/ueber-mich/">Über mich</a
+                    ><a class="tab-link" href="/impressum/">Rechtliches</a
+                    ><button
+                        class="tab-link"
+                        id="theme-toggle"
+                        type="button"
+                        aria-label="Darstellung wechseln"
+                        aria-pressed="false"
+                    >
+                        <span aria-hidden="true">◐</span>
+                    </button>
+                </div>
+                <button
+                    class="tab-link md:hidden"
+                    id="mobile-theme-toggle"
+                    type="button"
+                    aria-label="Darstellung wechseln"
+                    aria-pressed="false"
+                >
+                    <span aria-hidden="true">◐</span>
+                </button>
+            </nav>
+        </header>
+        <main id="inhalt" class="site-container pb-24 pt-36">
+            <p class="eyebrow">404</p>
+            <h1 class="page-title mt-4 font-semibold tracking-tight text-slate-950 dark:text-white">
+                Diese Seite gibt es nicht.
+            </h1>
+            <p class="prose-content mt-6">Der aufgerufene Pfad gehört nicht zu dieser Website.</p>
+            <a class="button-primary mt-8" href="/">Zur Startseite</a>
+        </main>
+        <nav class="mobile-tabbar" aria-label="Mobile Hauptnavigation">
+            <a class="tab-link" href="/">Start</a><a class="tab-link" href="/projekte/">Projekte</a
+            ><a class="tab-link" href="/ueber-mich/">Über mich</a
+            ><a class="tab-link" href="/impressum/">Rechtliches</a>
+        </nav>
+        <footer class="border-t border-slate-200 py-8 dark:border-slate-800">
+            <div
+                class="site-container flex flex-col gap-3 text-sm text-slate-600 dark:text-slate-400 sm:flex-row sm:items-center sm:justify-between"
+            >
+                <span>© 2026 Florian Cramer</span>
+                <div class="flex flex-wrap gap-4">
+                    <a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/impressum/"
+                        >Impressum</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/datenschutz/"
+                        >Datenschutz</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="https://github.com/FlorianCramer"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                    >
+                </div>
+            </div>
+        </footer>
+    </body>
 </html>

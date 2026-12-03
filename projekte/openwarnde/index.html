@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="light dark" />
+        <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+        <title>OpenWarnDE - Warn- und Geodatenplattform | Florian Cramer</title>
+        <meta
+            name="description"
+            content="Fallstudie zu OpenWarnDE: Öffentliche Warn- und Gefährdungsdaten verarbeiten, per API bereitstellen und regional mit MapLibre GL JS visualisieren."
+        />
+        <link rel="canonical" href="https://floriancramer.github.io/projekte/openwarnde/" />
+        <meta property="og:site_name" content="Florian Cramer" />
+        <meta
+            property="og:title"
+            content="OpenWarnDE - Warn- und Geodatenplattform | Florian Cramer"
+        />
+        <meta
+            property="og:description"
+            content="Ein Berufsschul- und Open-Source-Projekt für Datenverarbeitung, APIs und regionale Kartenvisualisierung mit React, TypeScript, Python und MapLibre."
+        />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content="https://floriancramer.github.io/projekte/openwarnde/" />
+        <meta
+            property="og:image"
+            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+        />
+        <meta property="og:locale" content="de_DE" />
+        <meta name="twitter:card" content="summary" />
+        <meta
+            name="twitter:title"
+            content="OpenWarnDE - Warn- und Geodatenplattform | Florian Cramer"
+        />
+        <meta
+            name="twitter:description"
+            content="Fallstudie zu OpenWarnDE: Datenverarbeitung, API-Bereitstellung und Kartenvisualisierung mit MapLibre."
+        />
+        <meta
+            name="twitter:image"
+            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+        />
+        <link rel="icon" href="/assets/img/profile-96.png" type="image/png" />
+        <link
+            rel="preload"
+            href="/assets/fonts/inter-latin.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/assets/css/style.css" />
+        <script>
+            try {
+                const theme = localStorage.getItem('theme');
+                if (
+                    theme === 'dark' ||
+                    (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+                ) {
+                    document.documentElement.dataset.theme = 'dark';
+                }
+            } catch {}
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "SoftwareApplication",
+                        "name": "OpenWarnDE",
+                        "applicationCategory": "DeveloperApplication",
+                        "operatingSystem": "Web",
+                        "mainEntityOfPage": "https://floriancramer.github.io/projekte/openwarnde/",
+                        "codeRepository": "https://github.com/FlorianCramer/OpenWarnDE",
+                        "description": "Open-Source-Projekt zur Verarbeitung öffentlicher Warn- und Gefährdungsdaten, Bereitstellung über eine API und regionaler Kartenvisualisierung.",
+                        "dateModified": "2026-12-03",
+                        "author": {
+                            "@type": "Person",
+                            "name": "Florian Cramer",
+                            "url": "https://floriancramer.github.io/ueber-mich/"
+                        }
+                    },
+                    {
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "Start",
+                                "item": "https://floriancramer.github.io/"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 2,
+                                "name": "Projekte",
+                                "item": "https://floriancramer.github.io/projekte/"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 3,
+                                "name": "OpenWarnDE",
+                                "item": "https://floriancramer.github.io/projekte/openwarnde/"
+                            }
+                        ]
+                    }
+                ]
+            }
+        </script>
+        <script src="/assets/js/components.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+        <header class="fixed inset-x-0 top-0 z-40 px-4 pt-4">
+            <nav
+                class="site-header mx-auto flex max-w-4xl items-center justify-between rounded-2xl border border-slate-200/80 bg-white/85 p-2 shadow-lg backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/85"
+                aria-label="Hauptnavigation"
+            >
+                <a
+                    class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold tracking-tight text-slate-900 dark:text-white"
+                    href="/"
+                    ><img
+                        class="h-9 w-9 rounded-full object-cover ring-1 ring-slate-300 dark:ring-slate-700"
+                        src="/assets/img/profile-96.webp"
+                        alt=""
+                        width="36"
+                        height="36"
+                        decoding="async"
+                    />Florian Cramer</a
+                >
+                <div class="desktop-nav">
+                    <a class="tab-link" href="/">Start</a
+                    ><a class="tab-link" aria-current="page" href="/projekte/">Projekte</a
+                    ><a class="tab-link" href="/ueber-mich/">Über mich</a
+                    ><a class="tab-link" href="/impressum/">Rechtliches</a
+                    ><button
+                        class="tab-link"
+                        id="theme-toggle"
+                        type="button"
+                        aria-label="Darstellung wechseln"
+                        aria-pressed="false"
+                    >
+                        <span aria-hidden="true">◐</span>
+                    </button>
+                </div>
+                <button
+                    class="tab-link md:hidden"
+                    id="mobile-theme-toggle"
+                    type="button"
+                    aria-label="Darstellung wechseln"
+                    aria-pressed="false"
+                >
+                    <span aria-hidden="true">◐</span>
+                </button>
+            </nav>
+        </header>
+        <main id="inhalt" class="site-container pb-24 pt-36">
+            <article>
+                <p class="eyebrow">Berufsschulprojekt · Open Source · in Entwicklung</p>
+                <h1
+                    class="page-title mt-4 max-w-4xl font-semibold tracking-tight text-slate-950 dark:text-white"
+                >
+                    <span class="no-hyphens">OpenWarnDE</span>
+                </h1>
+                <p class="mt-6 max-w-3xl text-2xl leading-9 text-slate-700 dark:text-slate-300">
+                    OpenWarnDE ist eine Open-Source-Plattform, die öffentliche Warn- und
+                    Gefährdungsdaten zusammenführt, über eine API bereitstellt und regional auf
+                    einer Karte darstellt.
+                </p>
+                <p class="mt-4 text-sm text-slate-600 dark:text-slate-400">
+                    Projekt von
+                    <a
+                        class="text-blue-700 underline underline-offset-4 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
+                        href="/ueber-mich/"
+                        >Florian Cramer</a
+                    >
+                    · Stand: <time datetime="2026-12-03">3. Dezember 2026</time>
+                </p>
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a
+                        class="button-primary"
+                        href="https://github.com/FlorianCramer/OpenWarnDE"
+                        rel="noopener noreferrer"
+                        >Repository ansehen</a
+                    >
+                </div>
+                <div
+                    class="mt-20 grid gap-12 border-t border-slate-200 pt-12 lg:grid-cols-[1fr_.65fr] dark:border-slate-800"
+                >
+                    <div class="prose-content">
+                        <h2>Ausgangspunkt</h2>
+                        <p>
+                            OpenWarnDE entstand im Rahmen meiner Ausbildung zum Fachinformatiker für
+                            Anwendungsentwicklung und ist meine bisher umfangreichste
+                            Auseinandersetzung mit klassischer Softwareentwicklung. Die Idee:
+                            öffentliche Warn- und Gefährdungsdaten aus verschiedenen Quellen in
+                            einer Anwendung zusammenführen.
+                        </p>
+                        <h2>Technische Umsetzung</h2>
+                        <p>
+                            Eine eigene Verarbeitungs- und Filterlogik überführt die Daten in ein
+                            einheitliches Format. Eine API stellt sie für externe Anwendungen und
+                            den OpenWarnDE-Client bereit. Die webbasierte Warn- und Wetterplattform
+                            wertet sie regional aus und visualisiert sie mit MapLibre GL JS auf
+                            einer Karte.
+                        </p>
+                        <ul>
+                            <li>Zusammenführung und Normalisierung öffentlicher Datenquellen</li>
+                            <li>Eigene Verarbeitungs-, Filter- und Warnlogik</li>
+                            <li>Geodatenverarbeitung und Overpass-Abfragen</li>
+                            <li>Interaktive Kartenvisualisierung mit MapLibre GL JS</li>
+                        </ul>
+                        <h2>Was ich dabei lerne</h2>
+                        <p>
+                            Das Projekt verbindet Webentwicklung mit Datenverarbeitung, APIs und
+                            Geodaten. Ich beschäftige mich dabei mit der Konzeption einer Backend-
+                            und Firebase-Infrastruktur sowie mit der Frage, wie sich Informationen
+                            verständlich darstellen lassen.
+                        </p>
+                        <h2>Status und Grenzen</h2>
+                        <p>
+                            OpenWarnDE ist ein Lern- und Entwicklungsprojekt und keine zertifizierte
+                            oder produktiv eingesetzte Einsatzsoftware. Im momentanen
+                            Entwicklungsschritt ist die Web-App nicht öffentlich gehostet, sondern
+                            läuft ausschließlich in der lokalen Entwicklungsumgebung.
+                        </p>
+                    </div>
+                    <aside class="surface h-fit p-6" aria-label="Projektdaten">
+                        <p class="eyebrow">Projektsteckbrief</p>
+                        <dl class="mt-5 space-y-3 text-sm text-slate-700 dark:text-slate-300">
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">Art</dt>
+                                <dd>Berufsschul- und Open-Source-Projekt</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Status
+                                </dt>
+                                <dd>In Entwicklung (aktuell nur lokal)</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Technologien
+                                </dt>
+                                <dd>
+                                    React, TypeScript, Python, MapLibre GL JS, Firebase, Capacitor
+                                </dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Schwerpunkte
+                                </dt>
+                                <dd>Datenquellen, Warnlogik, API-Verarbeitung und Geodaten</dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+            </article>
+            <p class="mt-10 text-sm">
+                <a
+                    class="text-blue-700 underline underline-offset-4 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
+                    href="/projekte/"
+                    >← Zur Projektübersicht</a
+                >
+            </p>
+        </main>
+        <nav class="mobile-tabbar" aria-label="Mobile Hauptnavigation">
+            <a class="tab-link" href="/">Start</a
+            ><a class="tab-link" aria-current="page" href="/projekte/">Projekte</a
+            ><a class="tab-link" href="/ueber-mich/">Über mich</a
+            ><a class="tab-link" href="/impressum/">Rechtliches</a>
+        </nav>
+        <footer class="border-t border-slate-200 py-8 dark:border-slate-800">
+            <div
+                class="site-container flex flex-col gap-3 text-sm text-slate-600 dark:text-slate-400 sm:flex-row sm:items-center sm:justify-between"
+            >
+                <span>© 2026 Florian Cramer</span>
+                <div class="flex flex-wrap gap-4">
+                    <a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/impressum/"
+                        >Impressum</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/datenschutz/"
+                        >Datenschutz</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="https://github.com/FlorianCramer"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                    >
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

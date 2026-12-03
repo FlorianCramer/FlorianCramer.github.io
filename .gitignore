@@ -1,0 +1,8 @@
+#ai 
+CLAUDE.md
+.agents
+.claude
+skills-lock.json
+
+# npm
+node_modules

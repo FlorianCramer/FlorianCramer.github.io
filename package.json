@@ -1,0 +1,37 @@
+{
+    "name": "FlorianCramer.github.io",
+    "version": "0.0.2",
+    "private": true,
+    "type": "module",
+    "author": {
+        "name": "Flo",
+        "email": "cramerflorian057@gmail.com",
+        "url": "https://floriancramer.github.io/"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/FlorianCramer/FlorianCramer.github.io.git"
+    },
+    "funding": {
+        "type": "github",
+        "url": "https://github.com/FlorianCramer/FlorianCramer.github.io"
+    },
+    "bugs": {
+        "url": "https://github.com/FlorianCramer/FlorianCramer.github.io/issues"
+    },
+    "devDependencies": {
+        "prettier": "^3.4.0",
+        "tailwindcss": "^3.4.17"
+    },
+    "scripts": {
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "build:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --minify",
+        "dev:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --watch"
+    },
+    "keywords": [
+        "blog",
+        "cramer"
+    ]
+}

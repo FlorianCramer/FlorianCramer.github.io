@@ -1,0 +1,21 @@
+# Florian Cramer
+
+> Persönliche Portfolio-Website von Florian Cramer: Ausbildung zum Fachinformatiker für Anwendungsentwicklung mit eigenen Softwareprojekten (OpenWarnDE und MyOwnCar).
+
+## Person & Hintergrund
+
+- **Name:** Florian Cramer
+- **Ausbildung:** Fachinformatiker für Anwendungsentwicklung (3. Lehrjahr)
+- **Berufspraxis:** SQL, PostgreSQL, Datenmodellierung, technische Tickets, Anforderungsanalyse und Kundenkommunikation
+- **GitHub:** https://github.com/FlorianCramer
+- **Kontakt:** mailto:cramerflorian057@gmail.com
+
+## Seiten
+
+- [Startseite](https://floriancramer.github.io/): Kurzvorstellung, aktueller Fokus und ausgewählte Projekte
+- [Über mich](https://floriancramer.github.io/ueber-mich/): Berufspraxis, eigene Lernziele und Kompetenzprofil
+- [Projektübersicht](https://floriancramer.github.io/projekte/): Übersicht über OpenWarnDE und MyOwnCar (moc)
+- [OpenWarnDE](https://floriancramer.github.io/projekte/openwarnde/): Berufsschul- und Open-Source-Projekt zur Zusammenführung öffentlicher Warn- und Gefährdungsdaten (React, TypeScript, Python, MapLibre GL JS, Firebase, Capacitor)
+- [MyOwnCar (moc)](https://floriancramer.github.io/projekte/myowncar/): Eigenständiges Freizeitprojekt für eine digitale Einzelfahrzeugakte (Next.js, Capacitor, KI-gestützte Entwicklung mit eigener Qualitätsprüfung)
+- [Impressum](https://floriancramer.github.io/impressum/): Anbieterkennzeichnung gemäß § 5 DDG und § 18 Abs. 2 MStV
+- [Datenschutzerklärung](https://floriancramer.github.io/datenschutz/): Hinweise nach DSGVO und TDDDG zu GitHub Pages und lokaler Theme-Speicherung
