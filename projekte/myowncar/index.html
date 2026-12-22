@@ -9,8 +9,10 @@
         <title>MyOwnCar (moc) - Digitale Fahrzeugakte | Florian Cramer</title>
         <meta
             name="description"
-            content="MyOwnCar (moc) ist eine digitale Einzelfahrzeugakte für Tankhistorie, Verbrauch, Reparaturen und Fahrzeugkosten auf Basis von Next.js und Capacitor."
+            content="moc - My Own Car ist eine lokale, offlinefähige Fahrzeugakte für Fahrzeugdaten, Tanken, Wartung, Kosten, Dokumente und Notizen."
         />
+        <meta name="author" content="Florian Cramer" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <link rel="canonical" href="https://floriancramer.github.io/projekte/myowncar/" />
         <meta property="og:site_name" content="Florian Cramer" />
         <meta
@@ -19,16 +21,21 @@
         />
         <meta
             property="og:description"
-            content="Ein eigenständiges Freizeitprojekt zur Erfassung und Auswertung fahrzeugbezogener Daten, entwickelt mit Next.js, Capacitor und KI-Unterstützung."
+            content="Fahrzeugdaten bleiben auf deinem Gerät. Erfahre, welche Funktionen moc bietet und wie die App mit deinen Daten umgeht."
         />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://floriancramer.github.io/projekte/myowncar/" />
         <meta
             property="og:image"
-            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+            content="https://floriancramer.github.io/assets/img/moc-mascot.png"
         />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1254" />
+        <meta property="og:image:height" content="1254" />
+        <meta property="og:image:alt" content="Moci, das Maskottchen von My Own Car Interactive" />
         <meta property="og:locale" content="de_DE" />
-        <meta name="twitter:card" content="summary" />
+        <meta property="article:modified_time" content="2026-12-23T00:00:00+01:00" />
+        <meta name="twitter:card" content="summary_large_image" />
         <meta
             name="twitter:title"
             content="MyOwnCar (moc) - Digitale Fahrzeugakte | Florian Cramer"
@@ -39,8 +46,9 @@
         />
         <meta
             name="twitter:image"
-            content="https://floriancramer.github.io/assets/img/profile-600.jpg"
+            content="https://floriancramer.github.io/assets/img/moc-mascot.png"
         />
+        <meta name="twitter:image:alt" content="Moci, das Maskottchen von My Own Car Interactive" />
         <link rel="icon" href="/assets/img/profile-96.png" type="image/png" />
         <link
             rel="preload"
@@ -70,10 +78,18 @@
                         "name": "MyOwnCar (moc)",
                         "alternateName": "moc",
                         "applicationCategory": "UtilitiesApplication",
-                        "operatingSystem": "Web, Mobile",
+                        "operatingSystem": "Android",
                         "mainEntityOfPage": "https://floriancramer.github.io/projekte/myowncar/",
-                        "description": "Digitale Einzelfahrzeugakte für Tankhistorie, Verbrauch, Ausgaben und langfristige Fahrzeugkosten auf Basis von Next.js und Capacitor.",
-                        "dateModified": "2026-12-03",
+                        "description": "Lokale, offlinefähige Fahrzeugakte für Fahrzeugdaten, Ereignisse, Dateien und Notizen.",
+                        "dateModified": "2026-12-23",
+                        "inLanguage": "de-DE",
+                        "image": "https://floriancramer.github.io/assets/img/moc-mascot.png",
+                        "featureList": [
+                            "Lokale Fahrzeugakte",
+                            "Tank-, Wartungs- und Kostenhistorie",
+                            "Lokale Speicherung von Fotos, Dokumenten und Notizen",
+                            "Offline nutzbar"
+                        ],
                         "author": {
                             "@type": "Person",
                             "name": "Florian Cramer",
@@ -162,8 +178,9 @@
                     <span class="no-hyphens">MyOwnCar</span> (moc)
                 </h1>
                 <p class="mt-6 max-w-3xl text-2xl leading-9 text-slate-700 dark:text-slate-300">
-                    MyOwnCar (kurz: moc) ist eine digitale Einzelfahrzeugakte, die Daten, Kosten und
-                    Ereignisse rund um ein Fahrzeug an einem Ort nachvollziehbar macht.
+                    moc - My Own Car ist deine lokale, offlinefähige Fahrzeugakte. Halte Fahrzeug,
+                    Tankvorgänge, Wartung, Kosten, Dokumente und Notizen an einem Ort fest - ohne
+                    Konto und ohne Cloud-Synchronisation.
                 </p>
                 <p class="mt-4 text-sm text-slate-600 dark:text-slate-400">
                     Projekt von
@@ -172,34 +189,67 @@
                         href="/ueber-mich/"
                         >Florian Cramer</a
                     >
-                    · Stand: <time datetime="2026-12-03">3. Dezember 2026</time>
+                    · Stand: <time datetime="2026-12-23">23. Dezember 2026</time>
                 </p>
+                <div
+                    class="surface mt-8 flex max-w-3xl flex-col items-center gap-2 p-4 text-center sm:flex-row sm:gap-6 sm:p-6 sm:text-left"
+                >
+                    <img
+                        class="h-28 w-28 shrink-0 object-contain sm:h-36 sm:w-36"
+                        src="/assets/img/moc-mascot.png"
+                        alt="Moci, das Maskottchen von My Own Car Interactive: ein freundliches kleines Auto mit Fahrzeugakte"
+                        width="512"
+                        height="512"
+                        fetchpriority="high"
+                    />
+                    <div class="min-w-0">
+                        <p class="eyebrow">Moci · My Own Car Interactive</p>
+                        <p
+                            class="mt-2 text-sm leading-6 text-slate-700 dark:text-slate-300 sm:text-base"
+                        >
+                            Moci begleitet dich durch deine lokale Fahrzeugverwaltung.
+                        </p>
+                    </div>
+                </div>
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a class="button-primary" href="#funktionen">Funktionen entdecken</a>
+                    <a class="button-secondary" href="/projekte/myowncar/privacy/"
+                        >Datenschutz der App</a
+                    >
+                </div>
                 <div class="mt-12 grid gap-10 lg:grid-cols-[1fr_.65fr]">
                     <div class="prose-content">
-                        <h2>Was die Anwendung erfasst</h2>
+                        <h2 id="funktionen">Deine Fahrzeugakte im Alltag</h2>
                         <p>
-                            MyOwnCar (moc) bündelt Tankvorgänge, Verbrauchswerte und
-                            fahrzeugbezogene Ausgaben. So entsteht eine chronologische
-                            Fahrzeughistorie als Grundlage, um laufende und künftige Kosten besser
-                            einzuschätzen.
+                            Erfasse die Informationen, die du für dein Fahrzeug brauchst. moc
+                            berechnet daraus Verläufe und Übersichten direkt in der App. Die App
+                            funktioniert offline; ein Nutzerkonto ist nicht erforderlich.
                         </p>
                         <ul>
-                            <li>Tankhistorie mit Menge, Kraftstoffpreis und Gesamtkosten</li>
-                            <li>
-                                Verbrauchs- und Kraftstoffpreisentwicklung über längere Zeiträume
-                            </li>
-                            <li>Ausgaben für Reparaturen, Wartung und weitere Anschaffungen</li>
-                            <li>
-                                Finanzielle Übersicht über laufende und zukünftige Fahrzeugkosten
-                            </li>
+                            <li>Fahrzeugdaten und Kaufangaben</li>
+                            <li>Tankvorgänge, Kilometerstände, Verbrauchs- und Kostenanalysen</li>
+                            <li>Wartung, Reparaturen und weitere Ereignisse</li>
+                            <li>Fotos, Dokumente und eigene Notizen</li>
+                            <li>Lokale Datensicherung und Wiederherstellung per Backup-Datei</li>
                         </ul>
+                        <h2>Deine Daten bleiben auf deinem Gerät</h2>
+                        <p>
+                            Fahrzeugakte, Anhänge und Einstellungen werden lokal auf deinem Gerät
+                            gespeichert. moc hat keinen Backend-Server und synchronisiert keine
+                            Fahrzeugdaten in eine Cloud. Es gibt keine Analyse-, Werbe- oder
+                            Tracking-SDKs. Backups exportierst und verwaltest du selbst.
+                        </p>
+                        <p>
+                            Details zu den erfassten Daten, zur lokalen Fehlerprotokollierung und
+                            zum Löschen findest du in der
+                            <a href="/projekte/myowncar/privacy/">Datenschutzerklärung für moc</a>.
+                        </p>
                         <h2>Entwicklung und KI</h2>
                         <p>
-                            Technisch basiert MyOwnCar (moc) auf Next.js und Capacitor und verbindet
-                            Webentwicklung mit der Bereitstellung als mobile Anwendung. Bei der
-                            Umsetzung nutze ich KI als Entwicklungswerkzeug. Mein Schwerpunkt liegt
-                            auf der Konzeption, der Strukturierung von Aufgaben sowie dem Prüfen,
-                            Testen und schrittweisen Verbessern der Ergebnisse.
+                            moc wird mit Next.js und Capacitor entwickelt und derzeit als
+                            Android-App bereitgestellt. KI unterstützt Teile des
+                            Entwicklungsprozesses; ich konzipiere, prüfe und verbessere die
+                            Ergebnisse schrittweise.
                         </p>
                         <p>
                             Das Projekt hilft mir, moderne Entwicklungsprozesse praktisch
@@ -218,20 +268,36 @@
                                 <dt class="font-medium text-slate-600 dark:text-slate-400">
                                     Technologien
                                 </dt>
-                                <dd>Next.js, Capacitor</dd>
+                                <dd>Android, Next.js, Capacitor</dd>
                             </div>
                             <div>
                                 <dt class="font-medium text-slate-600 dark:text-slate-400">
                                     Schwerpunkt
                                 </dt>
                                 <dd>
-                                    Konzeption, KI-gestützte Entwicklung und manuelle
-                                    Qualitätsprüfung
+                                    Lokale Datenhaltung, mobile Fahrzeugverwaltung und geprüfte
+                                    KI-Unterstützung in der Entwicklung
                                 </dd>
                             </div>
                         </dl>
                     </aside>
                 </div>
+                <section class="surface mt-10 p-6 sm:p-8" aria-labelledby="moc-privacy-heading">
+                    <p class="eyebrow">Datenschutz</p>
+                    <h2
+                        id="moc-privacy-heading"
+                        class="mt-3 text-2xl font-semibold text-slate-950 dark:text-white"
+                    >
+                        Du behältst die Kontrolle über deine Fahrzeugdaten.
+                    </h2>
+                    <p class="mt-3 max-w-2xl text-slate-700 dark:text-slate-300">
+                        Die App speichert deine Angaben lokal. Hier steht, welche Daten verarbeitet
+                        werden, wie Backups funktionieren und wie du lokale Daten löschst.
+                    </p>
+                    <a class="button-primary mt-5" href="/projekte/myowncar/privacy/"
+                        >Datenschutzerklärung moc</a
+                    >
+                </section>
             </article>
             <p class="mt-10 text-sm">
                 <a

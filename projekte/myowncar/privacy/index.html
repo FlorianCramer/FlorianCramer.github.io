@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="light dark" />
+        <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+        <title>Datenschutzerklärung für moc - My Own Car | Florian Cramer</title>
+        <meta
+            name="description"
+            content="Datenschutzhinweise zur moc-App: lokale Speicherung von Fahrzeugdaten, Fehlerprotokoll, Backups, Löschung und deine Rechte."
+        />
+        <meta name="author" content="Florian Cramer" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href="https://floriancramer.github.io/projekte/myowncar/privacy/" />
+        <meta property="og:site_name" content="Florian Cramer" />
+        <meta property="og:title" content="Datenschutzerklärung für moc - My Own Car" />
+        <meta
+            property="og:description"
+            content="Wie moc Fahrzeugdaten verarbeitet, lokal speichert und wie du sie löschen oder exportieren kannst."
+        />
+        <meta property="og:type" content="website" />
+        <meta
+            property="og:url"
+            content="https://floriancramer.github.io/projekte/myowncar/privacy/"
+        />
+        <meta
+            property="og:image"
+            content="https://floriancramer.github.io/assets/img/moc-mascot.png"
+        />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1254" />
+        <meta property="og:image:height" content="1254" />
+        <meta property="og:image:alt" content="Moci, das Maskottchen von My Own Car Interactive" />
+        <meta property="og:locale" content="de_DE" />
+        <meta property="og:updated_time" content="2026-12-23T00:00:00+01:00" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Datenschutzerklärung für moc - My Own Car" />
+        <meta
+            name="twitter:description"
+            content="Wie moc Fahrzeugdaten verarbeitet, lokal speichert und wie du sie löschen oder exportieren kannst."
+        />
+        <meta
+            name="twitter:image"
+            content="https://floriancramer.github.io/assets/img/moc-mascot.png"
+        />
+        <meta name="twitter:image:alt" content="Moci, das Maskottchen von My Own Car Interactive" />
+        <link rel="icon" href="/assets/img/profile-96.png" type="image/png" />
+        <link
+            rel="preload"
+            href="/assets/fonts/inter-latin.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/assets/css/style.css" />
+        <script>
+            try {
+                const theme = localStorage.getItem('theme');
+                if (
+                    theme === 'dark' ||
+                    (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+                ) {
+                    document.documentElement.dataset.theme = 'dark';
+                }
+            } catch {}
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "WebPage",
+                        "@id": "https://floriancramer.github.io/projekte/myowncar/privacy/#webpage",
+                        "url": "https://floriancramer.github.io/projekte/myowncar/privacy/",
+                        "name": "Datenschutzerklärung für moc - My Own Car",
+                        "description": "Datenschutzhinweise zur moc-App: lokale Speicherung von Fahrzeugdaten, Fehlerprotokoll, Backups, Löschung und deine Rechte.",
+                        "inLanguage": "de-DE",
+                        "dateModified": "2026-12-23",
+                        "primaryImageOfPage": {
+                            "@type": "ImageObject",
+                            "url": "https://floriancramer.github.io/assets/img/moc-mascot.png",
+                            "width": 1254,
+                            "height": 1254
+                        }
+                    },
+                    {
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "Start",
+                                "item": "https://floriancramer.github.io/"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 2,
+                                "name": "Projekte",
+                                "item": "https://floriancramer.github.io/projekte/"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 3,
+                                "name": "MyOwnCar (moc)",
+                                "item": "https://floriancramer.github.io/projekte/myowncar/"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 4,
+                                "name": "Datenschutz für moc",
+                                "item": "https://floriancramer.github.io/projekte/myowncar/privacy/"
+                            }
+                        ]
+                    }
+                ]
+            }
+        </script>
+        <script src="/assets/js/components.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+        <header class="fixed inset-x-0 top-0 z-40 px-4 pt-4">
+            <nav
+                class="site-header mx-auto flex max-w-4xl items-center justify-between rounded-2xl border border-slate-200/80 bg-white/85 p-2 shadow-lg backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/85"
+                aria-label="Hauptnavigation"
+            >
+                <a
+                    class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold tracking-tight text-slate-900 dark:text-white"
+                    href="/"
+                    ><img
+                        class="h-9 w-9 rounded-full object-cover ring-1 ring-slate-300 dark:ring-slate-700"
+                        src="/assets/img/profile-96.webp"
+                        alt=""
+                        width="36"
+                        height="36"
+                        decoding="async"
+                    />Florian Cramer</a
+                >
+                <div class="desktop-nav">
+                    <a class="tab-link" href="/">Start</a
+                    ><a class="tab-link" aria-current="page" href="/projekte/">Projekte</a
+                    ><a class="tab-link" href="/ueber-mich/">Über mich</a
+                    ><a class="tab-link" href="/impressum/">Rechtliches</a
+                    ><button
+                        class="tab-link"
+                        id="theme-toggle"
+                        type="button"
+                        aria-label="Darstellung wechseln"
+                        aria-pressed="false"
+                    >
+                        <span aria-hidden="true">◐</span>
+                    </button>
+                </div>
+                <button
+                    class="tab-link md:hidden"
+                    id="mobile-theme-toggle"
+                    type="button"
+                    aria-label="Darstellung wechseln"
+                    aria-pressed="false"
+                >
+                    <span aria-hidden="true">◐</span>
+                </button>
+            </nav>
+        </header>
+        <main id="inhalt" class="site-container pb-24 pt-36">
+            <article>
+                <p class="eyebrow">moc · My Own Car</p>
+                <h1
+                    class="page-title mt-4 font-semibold tracking-tight text-slate-950 dark:text-white"
+                >
+                    Datenschutzerklärung
+                </h1>
+                <p class="mt-6 max-w-3xl text-xl leading-8 text-slate-700 dark:text-slate-300">
+                    Diese Hinweise erklären, welche Daten die mobile App moc verarbeitet und was mit
+                    ihnen geschieht. moc benötigt kein Nutzerkonto und speichert deine Fahrzeugakte
+                    lokal auf deinem Gerät.
+                </p>
+                <p class="mt-4 text-sm text-slate-600 dark:text-slate-400">
+                    Stand: <time datetime="2026-12-23">23. Dezember 2026</time>
+                </p>
+
+                <div class="mt-10 grid gap-8 lg:grid-cols-[1fr_.55fr]">
+                    <div class="prose-content">
+                        <h2>Verantwortlicher</h2>
+                        <address class="not-italic">
+                            Florian Cramer<br />
+                            Am Dorfbach 8<br />
+                            09322 Penig<br />
+                            E-Mail:
+                            <a href="mailto:cramerflorian057@gmail.com"
+                                >cramerflorian057@gmail.com</a
+                            >
+                        </address>
+                        <p>
+                            Eine Datenschutzbeauftragte oder ein Datenschutzbeauftragter ist nicht
+                            benannt.
+                        </p>
+
+                        <h2>Welche Daten du in moc speichern kannst</h2>
+                        <p>
+                            Du kannst Fahrzeug- und Kaufangaben, Kennzeichen und FIN/VIN,
+                            Kilometerstände, Tankvorgänge, Wartungs- und Kostenangaben, Notizen,
+                            Fotos sowie Dokumente eintragen. Solche Angaben und Dateien können
+                            personenbezogene Daten enthalten. moc verarbeitet sie, damit du deine
+                            Fahrzeugakte führen, durchsuchen und auswerten kannst. Die Eingabe ist
+                            freiwillig; ohne einzelne Angaben können zugehörige Funktionen fehlen.
+                        </p>
+
+                        <h2>Lokale Speicherung</h2>
+                        <p>
+                            Die Fahrzeugakte einschließlich Bilder, Anhänge und Notizen wird lokal
+                            in der App auf deinem Gerät gespeichert. Einstellungen wie Darstellung
+                            und haptisches Feedback werden ebenfalls lokal abgelegt. moc hat keinen
+                            Backend-Server und synchronisiert deine Fahrzeugdaten nicht mit einer
+                            Cloud. Die App enthält keine Analyse-, Werbe- oder Tracking-SDKs.
+                        </p>
+
+                        <h2>Technische Fehlerprotokolle</h2>
+                        <p>
+                            Zur Fehlersuche kann moc lokal bis zu 50 technische Fehlermeldungen
+                            speichern. Ein Eintrag enthält Zeitstempel, Fehlerart, Meldung und
+                            gegebenenfalls einen kurzen technischen Kontext. Die Meldung ist auf 500
+                            Zeichen, der Kontext auf 200 Zeichen begrenzt. Das Protokoll wird nicht
+                            automatisch übertragen; ältere Einträge werden bei neuen Meldungen
+                            verdrängt. Bei einer Supportanfrage entscheidest du selbst, ob du
+                            Angaben daraus weitergibst. Da Fehlermeldungen aus technischen Abläufen
+                            stammen, solltest du bei Supportanfragen prüfen, ob sie vertrauliche
+                            Angaben enthalten, bevor du sie weitergibst.
+                        </p>
+
+                        <h2>Kamera, Fotos, Dateien und Backups</h2>
+                        <p>
+                            Kamera, Galerie und Dateiauswahl werden nur verwendet, wenn du eine
+                            entsprechende Funktion selbst startest. Ausgewählte Bilder und Dokumente
+                            werden in deiner lokalen Fahrzeugakte gespeichert. Ein Backup kannst du
+                            als Datei exportieren und später wieder importieren. Exportierte Backups
+                            sind nicht durch moc verschlüsselt. Speicherort und Weitergabe
+                            entscheidest du selbst; sobald du eine Datei mit einer anderen App
+                            teilst, gelten auch deren Datenschutzinformationen.
+                        </p>
+
+                        <h2>Speicherdauer und Löschen</h2>
+                        <p>
+                            Lokale Daten bleiben auf deinem Gerät, bis du sie in moc löschst oder
+                            die App-Daten beziehungsweise die App selbst entfernst. „Alle Daten
+                            löschen“ in den Einstellungen entfernt die lokale Fahrzeugakte,
+                            zugehörige Dateien und App-Einstellungen. Exportierte Backup-Dateien
+                            musst du separat am gewählten Speicherort löschen.
+                        </p>
+
+                        <h2>Rechtsgrundlagen</h2>
+                        <p>
+                            Soweit die DSGVO auf eine Verarbeitung durch den Verantwortlichen
+                            anwendbar ist, erfolgt die Verarbeitung deiner Eingaben zur
+                            Bereitstellung der von dir angeforderten App-Funktionen (Art. 6 Abs. 1
+                            lit. b DSGVO). Die begrenzte lokale Fehlerprotokollierung dient einem
+                            funktionsfähigen und nachvollziehbaren Betrieb (Art. 6 Abs. 1 lit. f
+                            DSGVO). Die Nutzung von Kamera, Galerie oder Dateiauswahl wird durch
+                            deine jeweilige Aktion ausgelöst; erforderliche Geräteberechtigungen
+                            verwaltet das Betriebssystem.
+                        </p>
+
+                        <h2>Deine Rechte</h2>
+                        <p>
+                            Soweit die DSGVO anwendbar ist, kannst du im gesetzlichen Umfang
+                            Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und
+                            Datenübertragbarkeit verlangen sowie einer Verarbeitung widersprechen.
+                            Soweit eine Verarbeitung auf Einwilligung beruht, kannst du diese mit
+                            Wirkung für die Zukunft widerrufen. Für lokal gespeicherte Daten
+                            verwendest du am einfachsten die Ansichts-, Export- und Löschfunktionen
+                            der App. Du kannst dich außerdem unter
+                            <a href="mailto:cramerflorian057@gmail.com"
+                                >cramerflorian057@gmail.com</a
+                            >
+                            an den Verantwortlichen wenden. Du hast das Recht, dich bei einer
+                            Datenschutzaufsichtsbehörde zu beschweren, insbesondere bei der
+                            <a
+                                href="https://www.datenschutz.sachsen.de/kontakt.html"
+                                rel="noopener noreferrer"
+                                >Sächsischen Datenschutz- und Transparenzbeauftragten</a
+                            >.
+                        </p>
+
+                        <h2>Automatisierte Entscheidungen</h2>
+                        <p>
+                            moc verwendet keine automatisierte Entscheidungsfindung mit rechtlicher
+                            oder ähnlich erheblicher Wirkung.
+                        </p>
+
+                        <h2>Diese Website</h2>
+                        <p>
+                            Diese Seite beschreibt die mobile App. Informationen zur Verarbeitung
+                            von Zugriffsdaten beim Besuch dieser Portfolio-Website findest du in der
+                            <a href="/datenschutz/">Datenschutzerklärung dieser Website</a>.
+                        </p>
+                    </div>
+                    <aside class="surface h-fit p-6" aria-label="Datenschutz auf einen Blick">
+                        <p class="eyebrow">Auf einen Blick</p>
+                        <dl class="mt-5 space-y-4 text-sm text-slate-700 dark:text-slate-300">
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Speicherung
+                                </dt>
+                                <dd>Lokal auf deinem Gerät</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Konto
+                                </dt>
+                                <dd>Nicht erforderlich</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Cloud / Analyse
+                                </dt>
+                                <dd>
+                                    Keine Fahrzeugsynchronisation; keine Analyse- oder Tracking-SDKs
+                                </dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-slate-600 dark:text-slate-400">
+                                    Backups
+                                </dt>
+                                <dd>Von dir exportierte, unverschlüsselte Dateien</dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+            </article>
+            <p class="mt-10 text-sm">
+                <a
+                    class="text-blue-700 underline underline-offset-4 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
+                    href="/projekte/myowncar/"
+                    >← Zur Projektseite moc</a
+                >
+            </p>
+        </main>
+        <nav class="mobile-tabbar" aria-label="Mobile Hauptnavigation">
+            <a class="tab-link" href="/">Start</a
+            ><a class="tab-link" aria-current="page" href="/projekte/">Projekte</a
+            ><a class="tab-link" href="/ueber-mich/">Über mich</a
+            ><a class="tab-link" href="/impressum/">Rechtliches</a>
+        </nav>
+        <footer class="border-t border-slate-200 py-8 dark:border-slate-800">
+            <div
+                class="site-container flex flex-col gap-3 text-sm text-slate-600 dark:text-slate-400 sm:flex-row sm:items-center sm:justify-between"
+            >
+                <span>© 2026 Florian Cramer</span>
+                <div class="flex flex-wrap gap-4">
+                    <a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/impressum/"
+                        >Impressum</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="/datenschutz/"
+                        >Datenschutz Website</a
+                    ><a
+                        class="underline underline-offset-4 hover:text-blue-700 dark:hover:text-blue-300"
+                        href="https://github.com/FlorianCramer"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                    >
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
