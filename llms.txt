@@ -1,12 +1,14 @@
 # Florian Cramer
 
-> Persönliche Portfolio-Website von Florian Cramer: Ausbildung zum Fachinformatiker für Anwendungsentwicklung mit eigenen Softwareprojekten (OpenWarnDE und MyOwnCar).
+> Persönliches Entwicklerportfolio von Florian Cramer aus Leipzig. Florian absolviert eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung und vertieft Softwareentwicklung in eigenen Projekten.
 
 ## Person & Hintergrund
 
 - **Name:** Florian Cramer
 - **Ausbildung:** Fachinformatiker für Anwendungsentwicklung (3. Lehrjahr)
 - **Berufspraxis:** SQL, PostgreSQL, Datenmodellierung, technische Tickets, Anforderungsanalyse und Kundenkommunikation
+- **Projekt OpenWarnDE:** Berufsschul- und Open-Source-Lernprojekt in Entwicklung. Öffentliche Warn- und Gefährdungsdaten sollen verarbeitet, per API bereitgestellt und regional visualisiert werden. Die Web-App ist derzeit nicht öffentlich gehostet und kein Warnkanal für reale Gefahrenlagen.
+- **Projekt MyOwnCar (moc):** Eigenständiges Projekt für eine digitale Fahrzeugakte. Android-App mit lokaler Speicherung und Offline-Nutzung; Fahrzeugdaten werden nicht über einen Backend-Server synchronisiert.
 - **GitHub:** https://github.com/FlorianCramer
 - **Kontakt:** mailto:cramerflorian057@gmail.com
 
@@ -19,3 +21,4 @@
 - [MyOwnCar (moc)](https://floriancramer.github.io/projekte/myowncar/): Eigenständiges Freizeitprojekt für eine digitale Einzelfahrzeugakte (Next.js, Capacitor, KI-gestützte Entwicklung mit eigener Qualitätsprüfung)
 - [Impressum](https://floriancramer.github.io/impressum/): Anbieterkennzeichnung gemäß § 5 DDG und § 18 Abs. 2 MStV
 - [Datenschutzerklärung](https://floriancramer.github.io/datenschutz/): Hinweise nach DSGVO und TDDDG zu GitHub Pages und lokaler Theme-Speicherung
+- [Datenschutz für MyOwnCar](https://floriancramer.github.io/projekte/myowncar/privacy/): Informationen zur lokalen Verarbeitung und Verwaltung von App-Daten

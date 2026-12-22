@@ -66,16 +66,18 @@
                 "@context": "https://schema.org",
                 "@graph": [
                     {
-                        "@type": "SoftwareApplication",
+                        "@type": "SoftwareSourceCode",
                         "name": "OpenWarnDE",
-                        "applicationCategory": "DeveloperApplication",
-                        "operatingSystem": "Web",
                         "mainEntityOfPage": "https://floriancramer.github.io/projekte/openwarnde/",
                         "codeRepository": "https://github.com/FlorianCramer/OpenWarnDE",
+                        "programmingLanguage": ["TypeScript", "Python"],
+                        "runtimePlatform": "Web",
+                        "isAccessibleForFree": true,
                         "description": "Open-Source-Projekt zur Verarbeitung öffentlicher Warn- und Gefährdungsdaten, Bereitstellung über eine API und regionaler Kartenvisualisierung.",
-                        "dateModified": "2026-12-03",
+                        "dateModified": "2026-12-23",
                         "author": {
                             "@type": "Person",
+                            "@id": "https://floriancramer.github.io/#person",
                             "name": "Florian Cramer",
                             "url": "https://floriancramer.github.io/ueber-mich/"
                         }
@@ -173,7 +175,7 @@
                         href="/ueber-mich/"
                         >Florian Cramer</a
                     >
-                    · Stand: <time datetime="2026-12-03">3. Dezember 2026</time>
+                    · Stand: <time datetime="2026-12-23">23. Dezember 2026</time>
                 </p>
                 <div class="mt-8 flex flex-wrap gap-3">
                     <a
@@ -215,6 +217,14 @@
                             Geodaten. Ich beschäftige mich dabei mit der Konzeption einer Backend-
                             und Firebase-Infrastruktur sowie mit der Frage, wie sich Informationen
                             verständlich darstellen lassen.
+                        </p>
+                        <h2>Mein Beitrag und Projektgrenzen</h2>
+                        <p>
+                            Ich arbeite im Rahmen des Berufsschulprojekts an der Konzeption und
+                            Umsetzung der Datenverarbeitung, der API und der Kartenansicht mit. Das
+                            Repository dokumentiert den aktuellen Quellstand und die verwendeten
+                            Technologien. Das Projekt ist ein Lernprojekt; es wird nicht als
+                            verlässlicher Warnkanal für reale Gefahrenlagen angeboten.
                         </p>
                         <h2>Status und Grenzen</h2>
                         <p>
